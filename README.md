@@ -1,6 +1,6 @@
-# ClarityNote AI
+# OmniCare AI
 
-ClarityNote AI is a clinical documentation prototype that turns a
+OmniCare AI is a clinical documentation prototype that turns a
 doctor-patient conversation into AI-assisted clinical documentation. The current
 backend generates a SOAP note, clinical insights, validation notes, and then
 supports a doctor-finalized report.
